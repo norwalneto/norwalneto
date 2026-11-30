@@ -22,8 +22,11 @@
 </a>
 
 ### 🔝 Top Contributed Repo
-<a href="https://github.com/norwalneto">
-  <img height="180em" align="center" src="https://streak-stats.demolab.com/?user=norwalneto&theme=dark&hide_border=true&locale=pt_BR" />
+<a href="https://github.com/norwalneto/repo-um">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=norwalneto&repo=repo-um&theme=dark" />
+</a>
+<a href="https://github.com/norwalneto/repo-dois">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=norwalneto&repo=repo-dois&theme=dark" />
 </a>
 
 
