@@ -22,7 +22,9 @@
 </a>
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=norwalneto&limit=5&theme=dark&combine_all_yearly_contributions=true&locale=pt-br)
+<a href="https://github.com/norwalneto">
+  <img height="180em" align="center" src="https://streak-stats.demolab.com/?user=norwalneto&theme=dark&hide_border=true&locale=pt_BR" />
+</a>
 
 
 ## 🌐 Socials:
