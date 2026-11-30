@@ -22,13 +22,7 @@
 </a>
 
 ### 🔝 Top Contributed Repo
-<a href="https://github.com/norwalneto/repo-um">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=norwalneto&repo=repo-um&theme=dark" />
-</a>
-<a href="https://github.com/norwalneto/repo-dois">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=norwalneto&repo=repo-dois&theme=dark" />
-</a>
-
+![](https://github-contributor-stats.vercel.app/api?username=norwalneto&limit=5&theme=dark&combine_all_yearly_contributions=true&locale=pt-br)
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/norwal-gomes-13262615b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:norwalgomess@gmail.com) 
