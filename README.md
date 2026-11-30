@@ -22,9 +22,7 @@
 </a>
 
 ### 🔝 Top Contributed Repo
-<a href="https://github.com/norwalneto">
-  <img height="180em" src="https://github-contributor-stats.vercel.app/api?username=norwalneto&limit=5&theme=dark&combine_all_yearly_contributions=true"/>
-</a>
+![Contribuições](https://github.com/norwalneto/norwalneto/blob/main/metrics.notable.svg)
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/norwal-gomes-13262615b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:norwalgomess@gmail.com) 
