@@ -17,13 +17,13 @@
 <a href="https://github.com/anuraghazra/convoychat">
   <img height="180em" align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=norwalneto&layout=compact&langs_count=16&card_width=320&theme=dark&locale=pt-br" />
 </a>
-<a href="href=https://github.com/anuraghazra/github-readme-stats">
-  <img height="180em" align="center" src="https://nirzak-streak-stats.vercel.app/?user=norwalneto&theme=dark&hide_border=true&layout=compact&langs_count=16&locale=pt-br" />
+<a href="https://github.com/norwalneto">
+  <img height="180em" align="center" src="https://streak-stats.demolab.com/?user=norwalneto&theme=dark&hide_border=true&locale=pt_BR" />
 </a>
 
 ### 🔝 Top Contributed Repo
 <a href="https://github.com/norwalneto">
-  <img height="180em" align="center" src="https://streak-stats.demolab.com/?user=norwalneto&theme=dark&hide_border=true&locale=pt_BR" />
+  <img height="180em" src="https://github-contributor-stats.vercel.app/api?username=norwalneto&limit=5&theme=dark&combine_all_yearly_contributions=true"/>
 </a>
 
 ## 🌐 Socials:
